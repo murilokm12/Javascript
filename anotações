@@ -1,0 +1,36 @@
+Sreings são caracteres entre aspas ' ' " ".
+ 
+ Tipo boolean contém apenas dois valores : Truse e False.
+
++ - É o sinal de juntar ou adicionar.
+
+se juntar números com strings, o número se transforma em uma string.
+
+AND && -  é o operador lógico “E” (AND).
+
+Ele só retorna true se todas as condições forem verdadeiras.
+
+falso && falsee   - Expressão lógica.
+
+O operador AND requer que todas as condições sejam verdadeiras.
+Mas e se for suficiente que apenas uma condição seja verdade?
+
+OR || -  Retorna true desde que pelo menos uma das condições seja true.
+
+NOT ! - nega um valor booleano ( Retorna true se uma condição for false e vice-versa).
+
+if e else
+
+A instrução if executa o código apenas se o booleano no qual esta baseando for true( verdadeiro).
+
+se for false, ira pular código,não ira enviar o código.
+
+Valores true são chamadas de condições. Declarações que despendem de condições são chamadas de condicionais.
+condicionais decidem se o código é executado ou ignorado, elas vêm entre parentes ().
+
+
+>=. <=, > e < - operadores que pode uar para fazer comparações em condições de instruções if.
+
+
+
+
